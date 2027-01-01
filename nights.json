@@ -29,5 +29,42 @@
     "universation"
    ]
   }
+ },
+ {
+  "date": "2027-01-01",
+  "night": 2,
+  "minder": [
+   {
+    "who": "tertense",
+    "rule": "stuck",
+    "seen": "private private private",
+    "word": "prival"
+   }
+  ],
+  "constelly": {
+   "dream": "I dreamed a book of cells and pulled the day tiny house. You said it shaped you thought it worked on a a bon free to the…",
+   "scan": "2027-01-01-constelly.bin.gz"
+  },
+  "silkle": {
+   "dream": "I dreamed of a round-shaped selfie monitor screen and flowers to have provided. You were the time to complete it words.",
+   "scan": "2027-01-01-silkle.bin.gz",
+   "patent": {
+    "title": "Round-shaped selfie monitor screen",
+    "number": "D1,162,187",
+    "url": "https://patentsgazette.uspto.gov/week52/OG/html/1553-5/USD1162187-20261229.html"
+   }
+  },
+  "tertense": {
+   "dream": "I dreamed of creptious general species of light beams of light. When your shapes keep the was starting it felt said.",
+   "scan": "2027-01-01-tertense.bin.gz",
+   "about": "creptious",
+   "uses": [
+    "creptious"
+   ],
+   "tonight": [
+    "creptious",
+    "prival"
+   ]
+  }
  }
 ]
